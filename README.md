@@ -1,26 +1,44 @@
 # Mega Drive Game
 
-A Sega Mega Drive project POC built with [SGDK](https://github.com/Stephane-D/SGDK).
+A Sega Mega Drive / Genesis game prototype built with
+[SGDK](https://github.com/Stephane-D/SGDK).
 
-## Prerequisites
+## Project layout
 
-Docker
-Blastem
+- `inc/` — shared and state-specific headers
+- `src/` — game entry point, state management, audio, and game states
+- `res/` — graphics, music, sound effects, and the SGDK resource manifest
+- `out/` — generated build files and ROM
 
-## Build
+The current prototype displays a logo and developer screen before entering a
+placeholder game state.
 
-Builds run in the SGDK Docker image `registry.gitlab.com/doragasu/docker-sgdk:v2.11`. 
+## Requirements
 
-## Makefile
+- [Docker](https://docs.docker.com/engine/install/), to build the ROM
+- [BlastEm](https://www.retrodev.com/blastem/) installed and on `PATH`, to run it
 
+The build uses the SGDK Docker image
+[`registry.gitlab.com/doragasu/docker-sgdk:v2.11`](https://gitlab.com/doragasu/docker-sgdk).
+You don't need a separate native SGDK installation.
 
-Use `make debug` for a debug build, `make release` for an optimized build, or `make clean` to remove generated files. SGDK writes the ROM and intermediate files under `out/`.
+## Build and run
 
-Use `make run` to build and launch the ROM.
+```sh
+make          # Build out/rom.bin
+make run      # Build and launch the ROM in BlastEm
+make debug    # Build a debug ROM
+make release  # Build an optimized ROM
+make clean    # Remove generated build files
+```
 
+## Credits
 
-## Thanks
+Thanks to [Beatscribe](https://github.com/Beatscribe/homebrew_vgm) for the audio
+files used in this project, and to [doragasu](https://gitlab.com/doragasu) for
+the SGDK Docker build image.
 
-Thank you to [Beatscribe](https://github.com/Beatscribe/homebrew_vgm) for the audio files used in this project.
+## License
 
-https://gitlab.com/doragasu for the SGDK Docker build image.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for
+details.
