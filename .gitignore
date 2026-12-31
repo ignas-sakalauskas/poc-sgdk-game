@@ -1,0 +1,7 @@
+# SGDK generated output
+/out/
+*.bin
+*.elf
+*.map
+*.sym
+**/.DS_Store

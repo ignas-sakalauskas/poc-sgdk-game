@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "name": "SGDK",
+            "includePath": [
+                "${workspaceFolder}/inc",
+                "${workspaceFolder}/res",
+                "${userHome}/src/SGDK/inc",
+                "${userHome}/src/SGDK/res"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/inc",
+                    "${workspaceFolder}/res",
+                    "${workspaceFolder}/src",
+                    "${userHome}/src/SGDK/inc",
+                    "${userHome}/src/SGDK/res",
+                    "${userHome}/src/SGDK/src"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            },
+            "defines": [
+                "SGDK_GCC"
+            ],
+            "cStandard": "c11"
+        }
+    ],
+    "version": 4
+}
